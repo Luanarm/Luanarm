@@ -9,7 +9,6 @@ Here are some ideas to get you started:
 ### :woman_technologist: About Me :
 Backend developer at RBC and York University Computer Science grad. I like building reliable services and seeing how they fit into the bigger system.
 
-- :woman_technologist: About Me
 - :telescope: Currently: Backend Developer @ RBC
 - :mortar_board: B.Sc. Computer Science, York University
 - :briefcase: Previously: Technical Systems Analyst Intern @ RBC · IT Co-Chair @ ElleHacks
